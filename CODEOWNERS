@@ -1,0 +1,3 @@
+# Core functionality - changes here should be rare!
+/src/app.py @sxkhbn-ship-it
+/src/backend/database.py @sxkhbn-ship-it
